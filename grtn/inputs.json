@@ -1,0 +1,186 @@
+{
+  "graphs": {
+    "Amazon": {
+      "features": 25,
+      "hashes": {
+        "degree": "a27a3f9df2d893a32b3ead4f2cd6dfc34606a0a9eafe59d94284c70cb9a5d6bd",
+        "edges": "2af0b8545d67bff6b1d1776355b80b1567b0db368c4ff7931d86708b99580c97",
+        "groups": "866ac8af0d3bca463388b2f10a8d0ebf3fa0a5903af33bb65285b3e7ba3ece28",
+        "ptr": "26b9697c211ff65e86b3b2528259973369e36f0763cc5100bc34ab258a655199",
+        "roles": "7cc7d8207e1e2a4943138b722b8b17b73a22b5809dcc03b930a5f8b00bc8baa8",
+        "types": "de3673a89227a7364bd77ef40f20f2971c45e1f89229a9701e46b18b0f74abc2",
+        "x": "1f4e23adebcf0009d2605f35e6e0a2f55b9f5b01d0a0fb7760a41c43b77163d1"
+      },
+      "nodes": 11944,
+      "packed_arcs": 8835152,
+      "relations": {
+        "net_upu": 351216,
+        "net_usu": 7132958,
+        "net_uvu": 2073474
+      },
+      "source_sha256": "1f4e23adebcf0009d2605f35e6e0a2f55b9f5b01d0a0fb7760a41c43b77163d1"
+    },
+    "T-Finance": {
+      "features": 10,
+      "hashes": {
+        "degree": "1414d9b251a31ed8f2d72a35ad98103739ffecfc927214391a94dc8a835b7497",
+        "edges": "2ddefc33d1cfdf015bf6ba214fa0b7bf6859f6968d5006d44b405f0037b95c84",
+        "groups": "daa359fb60ccb036af0ca8d5157876a63a6fe44a5f7b4b6de5964c92bd4bef0d",
+        "ptr": "f2dde1a591afd1540e96d8e32e259ff3c10311fcfa35ed042881552f2aa4e46a",
+        "roles": "d67059117abbc716effee9c1ea2b2b3ec7b425414aaf8e42372d6a4b22bfd363",
+        "types": "45fabd7f6ed557faace36e7c707f2d3ec74d8695228f2b32e4e55d8029a21063",
+        "x": "4eb3ba2a5e31b45bfaed02c2c823fa010b072f4ea4ae4c521299c165722dee6c"
+      },
+      "nodes": 39357,
+      "packed_arcs": 42445086,
+      "relations": {
+        "edge": 42445086
+      },
+      "source_sha256": "4eb3ba2a5e31b45bfaed02c2c823fa010b072f4ea4ae4c521299c165722dee6c"
+    },
+    "T-Social": {
+      "features": 10,
+      "hashes": {
+        "degree": "1ecc3e403a68ec6ea94cafbe25baf02833763fc32e49edcd236d1de56a54015d",
+        "edges": "defc120ac0c9d54b26e9654257cecc9404184a01a96917b734f7ba2264613074",
+        "groups": "cc80985a08aec862fc4e3da806abadd3c9722ef164434b3114264d6fd777d336",
+        "ptr": "acb77a968e39a436038cc6e99da0fb47a80cafa9849ecd7972f2484e6b8fa810",
+        "roles": "b07ded7563e218872bb5bddc565ac5acec56b49d164b89f8d0e4e1a2c3ac6531",
+        "types": "2beb18ecff926bd487705ee4e3b91df8e9055d64c2b8a69345ba9838267be521",
+        "x": "f0de605cc29e716fc2b4eac17cc5756b7aa559c94db591ee32a5cb883789d110"
+      },
+      "nodes": 5781065,
+      "packed_arcs": 146211016,
+      "relations": {
+        "edge": 146211016
+      },
+      "source_sha256": "f0de605cc29e716fc2b4eac17cc5756b7aa559c94db591ee32a5cb883789d110"
+    },
+    "YelpChi": {
+      "features": 32,
+      "hashes": {
+        "degree": "f67f650e629706ce8fa0c0b3e17edd60799f2f98d1c9ee3de2a3a1a02b6d3961",
+        "edges": "fa5463e5d7d45222382b28a2bcb9fb9beb4526477a118d311a4c1bf4271666d0",
+        "groups": "aa5ad4ccd732905d96cf05dd6a6603bd44d117d98a088dd2c0d3567e3f67060e",
+        "ptr": "dbf7dea9865f50dc9daddbb24f3b10565569f8a489c5d1c317831cd8fcc86ff4",
+        "roles": "fd3df99c9dbe072bd39593ad6b01bf7bdc36258d05ced407ad11e654d8849b24",
+        "types": "bfef9057fc592a666256f6142285599035d69d07213711df275911fc7bdd79a3",
+        "x": "9c6d2cde08ed4330dad9f6f7d33dd72fd4e91cd297b7cd3f11b39ee5381bcfc2"
+      },
+      "nodes": 45954,
+      "packed_arcs": 7693958,
+      "relations": {
+        "net_rsr": 6805486,
+        "net_rtr": 1147232,
+        "net_rur": 98630
+      },
+      "source_sha256": "9c6d2cde08ed4330dad9f6f7d33dd72fd4e91cd297b7cd3f11b39ee5381bcfc2"
+    }
+  },
+  "splits": [
+    {
+      "dataset": "Amazon",
+      "budget": "HIGH",
+      "fraction": 0.4,
+      "train": 3455,
+      "val": 1710,
+      "train_pos": 328,
+      "val_pos": 163,
+      "split_seed": 2,
+      "train_ids_sha256": "bbbfa410f21b270a11d940253e60172b4fb01c0554fd32624128b401c64e44d9",
+      "val_ids_sha256": "bed95f097ce4c3532a7e5435211d79ecd0b4dbda7aaa5e9ec83764797b9ff6fe",
+      "train_val_sha256": "e2fd86be102cdb10ce56ebcf36101779e37a9524737417b7de065869cd577dc9"
+    },
+    {
+      "dataset": "Amazon",
+      "budget": "LOW",
+      "fraction": 0.01,
+      "train": 86,
+      "val": 2822,
+      "train_pos": 8,
+      "val_pos": 268,
+      "split_seed": 2,
+      "train_ids_sha256": "21a397117c3ab11a396a6000e1fe2df1a78e0c2945f3d1ced7bd5a6be493ac62",
+      "val_ids_sha256": "807bb67d05534243086c5b2975ae85a225224382e3975016be6efdefd12de025",
+      "train_val_sha256": "48f9910371a084e2be21bf6b855861c7bc2d3d123f26f3458e5414dbb8f10e0b"
+    },
+    {
+      "dataset": "YelpChi",
+      "budget": "HIGH",
+      "fraction": 0.4,
+      "train": 18381,
+      "val": 9099,
+      "train_pos": 2671,
+      "val_pos": 1322,
+      "split_seed": 2,
+      "train_ids_sha256": "f4a0981981e655a13e3cf21b2eebad2c05689e20eb6f28f8b1a07372daea6366",
+      "val_ids_sha256": "75a7c03784e9d9cadac18bd9e9e96af1c6c46d0ede62a31621050e4fd094e3e1",
+      "train_val_sha256": "916983b29b7db2f22e58140fd75b3f605aafdae77022125f9b33334e2b3cb488"
+    },
+    {
+      "dataset": "YelpChi",
+      "budget": "LOW",
+      "fraction": 0.01,
+      "train": 459,
+      "val": 15013,
+      "train_pos": 67,
+      "val_pos": 2181,
+      "split_seed": 2,
+      "train_ids_sha256": "2ce25f3a6076ec0864770f2e6a53263a8a693788657ef34b68aeb2675389ad84",
+      "val_ids_sha256": "3f13022ef08ec98e9c78dfe1f586709105137854a82f1b3fa367f7d83acee10e",
+      "train_val_sha256": "5643360deb59af180ed51715a2196d1bd97f6e797df2e7ea329824127d19841c"
+    },
+    {
+      "dataset": "T-Finance",
+      "budget": "HIGH",
+      "fraction": 0.4,
+      "train": 15742,
+      "val": 7792,
+      "train_pos": 721,
+      "val_pos": 357,
+      "split_seed": 2,
+      "train_ids_sha256": "02370164126a3e693a20cacf40abb02780b39b59d4f057ab7aa67ed7f5abf445",
+      "val_ids_sha256": "73e2c37d51d72351b7341ac5a73a8d0df793556488a0eb041d9e4af35ead351c",
+      "train_val_sha256": "70cbfc3dd66b112e33e6d7d56026458481608ff8545a1dde5c3318ce9f496069"
+    },
+    {
+      "dataset": "T-Finance",
+      "budget": "LOW",
+      "fraction": 0.01,
+      "train": 393,
+      "val": 12858,
+      "train_pos": 18,
+      "val_pos": 589,
+      "split_seed": 2,
+      "train_ids_sha256": "ada20ccd37a6ec807fe0287625d2e358c7e81e0f97f1b758484721a3127815c0",
+      "val_ids_sha256": "f5d4bc414d554c229c695bb021d9ceb6df008fe3679a7fbe4e401ccb0f633035",
+      "train_val_sha256": "51f3aae59cd75f0034d9bdb9088de4081f4dd34cf0a28b51dc2a1bcccd3a04b4"
+    },
+    {
+      "dataset": "T-Social",
+      "budget": "HIGH",
+      "fraction": 0.4,
+      "train": 2312426,
+      "val": 1144650,
+      "train_pos": 69712,
+      "val_pos": 34507,
+      "split_seed": 2,
+      "train_ids_sha256": "85654361455a2f05eb7e5293c9791236b0b47d0dc2f2d2a2802aa9099346961b",
+      "val_ids_sha256": "c7713892b34f2fd1983ac7662b9aa5e05536c666945f96c1b186c5599dbce2d9",
+      "train_val_sha256": "7b6a80b0f5488277d62f79cbed5e6441f32869280bd7cf28f92f87e538ab8bfd"
+    },
+    {
+      "dataset": "T-Social",
+      "budget": "LOW",
+      "fraction": 0.0001,
+      "train": 578,
+      "val": 1907560,
+      "train_pos": 17,
+      "val_pos": 57507,
+      "split_seed": 2,
+      "train_ids_sha256": "75dd62e1dba8dfef549e468c8430a6f0739c5c5b91b24a47edf5869db2d7db18",
+      "val_ids_sha256": "0f6e02ba7755e7143c9da5e4e94eb27c1e10d6ee882a0e75e9b0745ffc3a0927",
+      "train_val_sha256": "eea556c05872e11c285302198b124687b0cd000ac1ecd82430a442da3e2ad873"
+    }
+  ]
+}
